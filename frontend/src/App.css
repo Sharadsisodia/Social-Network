@@ -1,0 +1,43 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+/* subtle animated header for modern feel */
+.App-header {
+  background: rgba(255,255,255,0.02);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: calc(10px + 1.2vmin);
+  color: white;
+  overflow: auto;
+}
+
+/* keep existing animation for the logo but softened */
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 18s linear;
+  }
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/* Keyframes keep as minimal decorative */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
